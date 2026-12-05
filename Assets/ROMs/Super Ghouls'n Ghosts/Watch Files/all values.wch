@@ -1,0 +1,6 @@
+SystemID SNES
+001EE8	w	u	0	WRAM	scroll lock
+00045E	w	u	0	WRAM	player y pos
+0014BE	w	u	0	WRAM	
+00045A	w	u	0	WRAM	player x pos
+

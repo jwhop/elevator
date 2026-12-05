@@ -1,0 +1,29 @@
+SystemID SNES
+001A62	w	u	0	WRAM	must freeze
+001A4C	w	u	0	WRAM	must freeze
+001A4A	w	u	0	WRAM	
+001A52	w	u	0	WRAM	
+001A56	w	u	0	WRAM	
+001A60	w	u	0	WRAM	must freeze
+00002A	w	u	0	WRAM	
+00004C	w	u	0	WRAM	
+00005E	w	u	0	WRAM	
+0000AE	w	u	0	WRAM	
+0000B2	w	u	0	WRAM	
+0000BE	w	u	0	WRAM	
+001A5E	w	u	0	WRAM	
+00191C	w	u	0	WRAM	y velocity?
+00191E	w	u	0	WRAM	
+001AF2	w	u	0	WRAM	
+001B20	w	u	0	WRAM	
+000EF3	b	u	0	WRAM	
+000BC2	w	u	0	WRAM	dk y position
+000FF6	w	s	0	WRAM	
+000EF2	w	u	0	WRAM	
+001632	w	u	0	WRAM	
+0016E4	w	u	0	WRAM	
+000E24	w	u	0	WRAM	
+000B20	w	u	0	WRAM	
+000B1A	w	u	0	WRAM	dk x pos
+000BC4	w	u	0	WRAM	
+

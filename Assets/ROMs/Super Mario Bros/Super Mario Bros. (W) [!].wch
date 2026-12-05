@@ -1,0 +1,9 @@
+SystemID NES
+0723	b	u	0	RAM	lock at 1 to stop scrolling
+0747	b	u	0	RAM	
+03AD	b	u	0	RAM	
+03B8	b	u	0	RAM	
+0086	b	u	0	RAM	mario x pos
+00CE	b	u	0	RAM	mario y pos
+00B5	b	u	0	RAM	
+
