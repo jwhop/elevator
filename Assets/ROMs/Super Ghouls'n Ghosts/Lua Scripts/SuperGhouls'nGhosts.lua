@@ -4,7 +4,11 @@ function main()
 		emu.yield();
 		local yPos = memory.read_u16_le(0x00045E); -- from 0(top) to 256(bottom)
 		local xPos = memory.read_u16_le(0x00045A) / 64000 * 256; -- from 0(left) to 256(right)
-		local x = unityhawk.callmethod("LuaCallback", tostring(xPos) .. "|" .. tostring(yPos));
+		local deathFlag = "Live";
+		if memory.read_u16_le(0x0002AC) == 0 then
+			deathFlag = "Death"
+		end
+		local x = unityhawk.callmethod("LuaCallback", tostring(xPos) .. "|" .. tostring(yPos) .. "|" .. deathFlag);
 		memory.write_u16_le(0x001EE8, 256);
 		if x then
 			local unityValues = split(x, '|');

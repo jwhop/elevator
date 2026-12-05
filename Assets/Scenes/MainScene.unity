@@ -865,7 +865,7 @@ MonoBehaviour:
   renderMode: 0
   targetRenderer: {fileID: 314691595}
   customRenderTexture: 0
-  renderTexture: {fileID: 924478636}
+  renderTexture: {fileID: 1611302122}
   passInputFromUnity: 1
   inputProvider: {fileID: 314691599}
   captureEmulatorAudio: 0
@@ -1001,6 +1001,7 @@ MonoBehaviour:
   ControlsForWhenCurrentlyPlaying: {fileID: 0}
   ControlsForWhenNotCurrentlyPlaying: {fileID: 0}
   rb: {fileID: 0}
+  deathFlag: 0
 --- !u!114 &314691599
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1386,6 +1387,7 @@ MonoBehaviour:
   ControlsForWhenCurrentlyPlaying: {fileID: 0}
   ControlsForWhenNotCurrentlyPlaying: {fileID: 0}
   rb: {fileID: 777597317}
+  deathFlag: 0
 --- !u!114 &351921210
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1999,13 +2001,13 @@ RenderTexture:
   m_Dimension: 2
   m_VolumeDepth: 1
   m_ShadowSamplingMode: 2
---- !u!84 &924478636
+--- !u!84 &931545319
 RenderTexture:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: Super Ghouls'n Ghosts
+  m_Name: Donkey Kong Country (1)
   m_ImageContentsHash:
     serializedVersion: 2
     Hash: 00000000000000000000000000000000
@@ -2693,44 +2695,6 @@ RectTransform:
   m_AnchoredPosition: {x: -11.2, y: -47.9}
   m_SizeDelta: {x: 10, y: 10}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!84 &1333382803
-RenderTexture:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: Donkey Kong Country (1)
-  m_ImageContentsHash:
-    serializedVersion: 2
-    Hash: 00000000000000000000000000000000
-  m_ForcedFallbackFormat: 4
-  m_DownscaleFallback: 0
-  m_IsAlphaChannelOptional: 0
-  serializedVersion: 5
-  m_Width: 128
-  m_Height: 112
-  m_AntiAliasing: 1
-  m_MipCount: -1
-  m_DepthStencilFormat: 0
-  m_ColorFormat: 57
-  m_MipMap: 0
-  m_GenerateMips: 1
-  m_SRGB: 1
-  m_UseDynamicScale: 0
-  m_BindMS: 0
-  m_EnableCompatibleFormat: 1
-  m_EnableRandomWrite: 0
-  m_TextureSettings:
-    serializedVersion: 2
-    m_FilterMode: 1
-    m_Aniso: 1
-    m_MipBias: 0
-    m_WrapU: 1
-    m_WrapV: 1
-    m_WrapW: 1
-  m_Dimension: 2
-  m_VolumeDepth: 1
-  m_ShadowSamplingMode: 2
 --- !u!1 &1374626711
 GameObject:
   m_ObjectHideFlags: 0
@@ -3821,7 +3785,7 @@ MonoBehaviour:
   renderMode: 0
   targetRenderer: {fileID: 1459305357}
   customRenderTexture: 0
-  renderTexture: {fileID: 1333382803}
+  renderTexture: {fileID: 931545319}
   passInputFromUnity: 1
   inputProvider: {fileID: 1459305360}
   captureEmulatorAudio: 0
@@ -5130,13 +5094,13 @@ Transform:
   - {fileID: 1116576643}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!84 &1693268506
+--- !u!84 &1611302122
 RenderTexture:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: TestEmulator
+  m_Name: Super Ghouls'n Ghosts
   m_ImageContentsHash:
     serializedVersion: 2
     Hash: 00000000000000000000000000000000
@@ -5187,7 +5151,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &1751711387
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5201,13 +5165,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   runOnEnable: 1
-  saveStateFile: {fileID: 5022602860645237092, guid: d5a338dca8a0c0a4989717fc6fe195e1, type: 3}
+  saveStateFile: {fileID: 5022602860645237092, guid: 92df3c85a7d682f42a19367f325973c9, type: 3}
   autoSelectRomFile: 1
-  romFile: {fileID: 5022602860645237092, guid: 6ae8c50c87e78234caf038e6bf615194, type: 3}
+  romFile: {fileID: 5022602860645237092, guid: dc8f369e2fb019340b18da788f62076c, type: 3}
   renderMode: 0
   targetRenderer: {fileID: 0}
   customRenderTexture: 0
-  renderTexture: {fileID: 1693268506}
+  renderTexture: {fileID: 1951118461}
   passInputFromUnity: 1
   inputProvider: {fileID: 0}
   captureEmulatorAudio: 0
@@ -5215,7 +5179,7 @@ MonoBehaviour:
     idealBufferSize: 512
     movingAverageN: 1024
     excessPressureFactor: 0.01
-  luaScriptFile: {fileID: 0}
+  luaScriptFile: {fileID: 5022602860645237092, guid: 05526b89d4a248441a4e0d931ebd42f5, type: 3}
   ramWatchFile: {fileID: 0}
   baseConfigFile: {fileID: 0}
   volume: 100
@@ -5536,6 +5500,44 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1841287844}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!84 &1951118461
+RenderTexture:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: TestEmulator
+  m_ImageContentsHash:
+    serializedVersion: 2
+    Hash: 00000000000000000000000000000000
+  m_ForcedFallbackFormat: 4
+  m_DownscaleFallback: 0
+  m_IsAlphaChannelOptional: 0
+  serializedVersion: 5
+  m_Width: 128
+  m_Height: 112
+  m_AntiAliasing: 1
+  m_MipCount: -1
+  m_DepthStencilFormat: 0
+  m_ColorFormat: 57
+  m_MipMap: 0
+  m_GenerateMips: 1
+  m_SRGB: 1
+  m_UseDynamicScale: 0
+  m_BindMS: 0
+  m_EnableCompatibleFormat: 1
+  m_EnableRandomWrite: 0
+  m_TextureSettings:
+    serializedVersion: 2
+    m_FilterMode: 1
+    m_Aniso: 1
+    m_MipBias: 0
+    m_WrapU: 1
+    m_WrapV: 1
+    m_WrapW: 1
+  m_Dimension: 2
+  m_VolumeDepth: 1
+  m_ShadowSamplingMode: 2
 --- !u!1 &2095184763
 GameObject:
   m_ObjectHideFlags: 0
